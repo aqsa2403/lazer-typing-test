@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laser Typing Test</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>💥 Laser Typing Test 💥</h1>
+    <p id="text-display"></p>
+    <textarea id="text-input" placeholder="Start typing..." autofocus></textarea>
+    <div class="stats">
+      <p>⏱ Time: <span id="timer">60</span>s</p>
+      <p>⚡ WPM: <span id="wpm">0</span></p>
+      <p>❌ Errors: <span id="errors">0</span></p>
+    </div>
+    <div class="laser-bar"><div id="progress"></div></div>
+    <button onclick="restartTest()">🔁 Restart</button>
+  </div>
+
+  <audio id="laser-sound" src="https://www.soundjay.com/button/sounds/beep-07.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
